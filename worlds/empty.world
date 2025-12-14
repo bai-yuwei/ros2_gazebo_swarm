@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+    <!-- 包含一个地平面 -->
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <!-- 包含光源 -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+  </world>
+</sdf>
